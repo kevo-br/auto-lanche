@@ -20,7 +20,7 @@ window.LANCHE = {
   rodizio: {
     ordem: ["Kevin", "Gustavo", "Renato", "Janela", "Eberton", "Ebraim", "Diego", "Helen", "Pablo"],
     aPartirDe: "2027-01-08",
-    comecaCom: "Janela",
+    comecaCom: "Pablo",
   },
 
   // Sextas já combinadas. Exemplos:
