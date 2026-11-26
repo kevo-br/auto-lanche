@@ -68,8 +68,8 @@ window.LANCHE = {
     { data: "2026-12-04", pessoas: ["Janela"] },
     { data: "2026-12-11", pessoas: ["Eberton"] },
     { data: "2026-12-18", pessoas: ["Ebraim"] },
-    { data: "2026-12-25", semLanche: true, motivo: "Natal" },
-    { data: "2027-01-01", semLanche: true, motivo: "Ano-Novo" },
+    { data: "2026-12-24", pessoas: ["Diego"] },
+    { data: "2026-12-31", pessoas: ["Helen"] },
   ],
 
   // Ideias de lanche. Com a lista vazia [], a seção não aparece no site.
