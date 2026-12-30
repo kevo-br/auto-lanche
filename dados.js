@@ -20,7 +20,7 @@ window.LANCHE = {
   rodizio: {
     ordem: ["Kevin", "Gustavo", "Renato", "Janela", "Eberton", "Ebraim", "Diego", "Helen", "Pablo"],
     aPartirDe: "2027-01-08",
-    comecaCom: "Pablo",
+    comecaCom: "Diego",
   },
 
   // Sextas já combinadas. Exemplos:
@@ -68,8 +68,8 @@ window.LANCHE = {
     { data: "2026-12-04", pessoas: ["Janela"] },
     { data: "2026-12-11", pessoas: ["Eberton"] },
     { data: "2026-12-18", pessoas: ["Ebraim"] },
-    { data: "2026-12-24", pessoas: ["Diego"] },
-    { data: "2026-12-31", pessoas: ["Helen"] },
+    { data: "2026-12-24", semLanche: true },
+    { data: "2026-12-31", semLanche: true },
   ],
 
   // Ideias de lanche. Com a lista vazia [], a seção não aparece no site.
